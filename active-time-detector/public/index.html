@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Active Time Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>⏱️ Active Time Detector</h1>
+        
+        <div class="card">
+            <h2>User Activity</h2>
+            <p>Time counts only when you move mouse or type.</p>
+            <div class="status-box" id="user-status">Status: Detecting...</div>
+            <div class="timer" id="user-timer">00:00:00</div>
+            <p class="label">User Active Time</p>
+        </div>
+
+        <div class="card">
+            <h2>Server Uptime</h2>
+            <p>Time since the Node.js process started.</p>
+            <div class="timer" id="server-timer">Loading...</div>
+            <p class="label">Server Active Time</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
